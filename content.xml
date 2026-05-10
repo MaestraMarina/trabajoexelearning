@@ -1,0 +1,701 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510142419KUNQ3E</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510142419JX84I2</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>GranjaMáticas</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Visitamos la granja escuela</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Marina Mostazo Aranda</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778414900993</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>b57b107c-b467-4b8c-9245-019b30b35df7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción del proyecto</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Descripción del proyecto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>b57b107c-b467-4b8c-9245-019b30b35df7</odePageId>
+      <odeBlockId>block-1778405798302-ri6medwm5</odeBlockId>
+      <blockName>&quot;GRANJAMÁTICAS&quot;</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>b57b107c-b467-4b8c-9245-019b30b35df7</odePageId>
+          <odeBlockId>block-1778405798302-ri6medwm5</odeBlockId>
+          <odeIdeviceId>idevice-1778405798298-p3kpg8dj6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Nuestra Situación de Aprendizaje  va dirigida a 1º de Educación Primaria y tiene como objetivo trabajar las matemáticas en vista a nuestra visita a la granja escuela. El alumnado vivirá una experiencia simulada y real de visita a una granja escuela donde deberá resolver retos matemáticos relacionados con animales, alimentos y tareas del campo. Se integran las TIC para reforzar el aprendizaje de forma interactiva y significativa.</p>
+<p><strong>TEMPORALIZACIÓN APROXIMADA: </strong>10 sesiones.</p>
+<p><strong>MATERIAS IMPLICADAS:</strong> Matemáticas.</p>
+<p><strong>IDIOMA: </strong>Castellano.</p>
+<p><strong>DESCRIPCIÓN GENERAL DE LO QUE SE PRETENDE QUE EL ALUMNADO TRABAJE O APRENDA:</strong></p>
+<p>- Realizar sumas y restas.<br />- Resolver problemas sencillos en contextos reales.<br />- Iniciarse en el uso de herramientas digitales.<br />- Desarrollar estrategias de cálculo básicas.</p>
+<p><br /><strong>JUSTIFICACIÓN DE LOS ELEMENTOS ANTERIORES:</strong></p>
+<p>Es importante establecer conexiones con las Matemáticas en contextos reales para que el aprendizaje resulte motivador y significativo. La visita a la granja-escuela genera gran expectación en nuestro alumnado y surgen diferentes retos y problemas matemáticos que resolverán desde una perspectiva cercana y realista. Trabajaremos bajo una metodología cooperativa y utilizaremos herramientas del movimiento OAOA. Además nos iniciaremos en la utilización de herramientas digitales, que resulta fundamental para que el alumnado se vaya familiarizando con las mismas, introduciéndolas en una actividad que llevaremos a cabo de manera real.  Como producto final calcularemos el precio de la excursión por alumno.</p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778405798298-p3kpg8dj6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Nuestra Situación de Aprendizaje  va dirigida a 1º de Educación Primaria y tiene como objetivo trabajar las matemáticas en vista a nuestra visita a la granja escuela. El alumnado vivirá una experiencia simulada y real de visita a una granja escuela donde deberá resolver retos matemáticos relacionados con animales, alimentos y tareas del campo. Se integran las TIC para reforzar el aprendizaje de forma interactiva y significativa.</p>\n<p><strong>TEMPORALIZACIÓN APROXIMADA: </strong>10 sesiones.</p>\n<p><strong>MATERIAS IMPLICADAS:</strong> Matemáticas.</p>\n<p><strong>IDIOMA: </strong>Castellano.</p>\n<p><strong>DESCRIPCIÓN GENERAL DE LO QUE SE PRETENDE QUE EL ALUMNADO TRABAJE O APRENDA:</strong></p>\n<p>- Realizar sumas y restas.<br />- Resolver problemas sencillos en contextos reales.<br />- Iniciarse en el uso de herramientas digitales.<br />- Desarrollar estrategias de cálculo básicas.</p>\n<p><br /><strong>JUSTIFICACIÓN DE LOS ELEMENTOS ANTERIORES:</strong></p>\n<p>Es importante establecer conexiones con las Matemáticas en contextos reales para que el aprendizaje resulte motivador y significativo. La visita a la granja-escuela genera gran expectación en nuestro alumnado y surgen diferentes retos y problemas matemáticos que resolverán desde una perspectiva cercana y realista. Trabajaremos bajo una metodología cooperativa y utilizaremos herramientas del movimiento OAOA. Además nos iniciaremos en la utilización de herramientas digitales, que resulta fundamental para que el alumnado se vaya familiarizando con las mismas, introduciéndolas en una actividad que llevaremos a cabo de manera real.  Como producto final calcularemos el precio de la excursión por alumno.</p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778405641797-4c0yp5wr8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778405641797-4c0yp5wr8</odePageId>
+      <odeBlockId>block-1778407173072-w92krzzez</odeBlockId>
+      <blockName>PROTEGE TUS DATOS</blockName>
+      <iconName>gallery</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778405641797-4c0yp5wr8</odePageId>
+          <odeBlockId>block-1778407173072-w92krzzez</odeBlockId>
+          <odeIdeviceId>idevice-1778407173070-udfcpxihu</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778407173070-udfcpxihu" title="" href="{{context_path}}/content/resources/2.3. INFOGRAFÍA.jpeg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/2.3. INFOGRAFÍA.jpeg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778407173070-udfcpxihu","img_0":{"img":"{{context_path}}/content/resources/2.3. INFOGRAFÍA.jpeg","thumbnail":"{{context_path}}/content/resources/2.3. INFOGRAFÍA.jpeg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778405663380-oyfi9s8gc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción del producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778405663380-oyfi9s8gc</odePageId>
+      <odeBlockId>block-1778407571491-mdtuuk6ls</odeBlockId>
+      <blockName>¿Qué vamos a hacer?</blockName>
+      <iconName>think_alt</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778405663380-oyfi9s8gc</odePageId>
+          <odeBlockId>block-1778407571491-mdtuuk6ls</odeBlockId>
+          <odeIdeviceId>idevice-1778407571489-xn7ufw9si</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En nuestro producto final vamos a realizar un presupuesto real de cuánto nos cuesta ir a la Granja- Escuela.</p>
+<p>Para ello, previamente debemos contactar con la granja y con la empresa de autobuses para que nos informen del precio que cada uno tenemos que pagar.</p>
+<p>Posteriormente organizaremos los datos adquiridos para finalmente, a través de los cálculos necesarios, poder saber cuánto dinero nos gastaremos en la visita.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778407571489-xn7ufw9si","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En nuestro producto final vamos a realizar un presupuesto real de cuánto nos cuesta ir a la Granja- Escuela.</p>\n<p>Para ello, previamente debemos contactar con la granja y con la empresa de autobuses para que nos informen del precio que cada uno tenemos que pagar.</p>\n<p>Posteriormente organizaremos los datos adquiridos para finalmente, a través de los cálculos necesarios, poder saber cuánto dinero nos gastaremos en la visita.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778405683646-7zk0clwho</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Curación de contenidos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778405683646-7zk0clwho</odePageId>
+      <odeBlockId>block-1778407839744-hlnt2fu46</odeBlockId>
+      <blockName>Padlet</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778405683646-7zk0clwho</odePageId>
+          <odeBlockId>block-1778407839744-hlnt2fu46</odeBlockId>
+          <odeIdeviceId>idevice-1778407839740-dnm9240zl</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/vd2s2xyw9s/pizarra-de-tareas-zc37zpbqoyu07nkw" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778405683646-7zk0clwho</odePageId>
+      <odeBlockId>block-1778414453044-0v9i10y28</odeBlockId>
+      <blockName>symbaloo</blockName>
+      <iconName>technology</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778405683646-7zk0clwho</odePageId>
+          <odeBlockId>block-1778414453044-0v9i10y28</odeBlockId>
+          <odeIdeviceId>idevice-1778414453043-siwd0st3o</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.symbaloo.com/mix/curacion-de-contenidos-udbh" title="Curación de contenidos">Symbaloo</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778414453043-siwd0st3o","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.symbaloo.com/mix/curacion-de-contenidos-udbh\" title=\"Curación de contenidos\">Symbaloo</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778405721180-1mebf6szd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Organización de actividades</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Organización de actividades</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778405721180-1mebf6szd</odePageId>
+      <odeBlockId>block-1778410688938-pwpw6o8gk</odeBlockId>
+      <blockName>Organización de Actividades</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778405721180-1mebf6szd</odePageId>
+          <odeBlockId>block-1778410688938-pwpw6o8gk</odeBlockId>
+          <odeIdeviceId>idevice-1778410688937-6y7me0y4o</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778410688937-6y7me0y4o" title="" href="{{context_path}}/content/resources/VISITA GRANJA-ESCUELA.jpeg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/VISITA GRANJA-ESCUELA.jpeg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778410688937-6y7me0y4o","img_0":{"img":"{{context_path}}/content/resources/VISITA GRANJA-ESCUELA.jpeg","thumbnail":"{{context_path}}/content/resources/VISITA GRANJA-ESCUELA.jpeg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778405738830-9b029v2ow</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Criterios de evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778405738830-9b029v2ow</odePageId>
+      <odeBlockId>block-1778412486254-2g9wqnqro</odeBlockId>
+      <blockName>¿Qué vamos a evaluar?</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778405738830-9b029v2ow</odePageId>
+          <odeBlockId>block-1778412486254-2g9wqnqro</odeBlockId>
+          <odeIdeviceId>idevice-1778412486252-914vo5sza</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778412486252-914vo5sza" title="" href="{{context_path}}/content/resources/¿Qué evaluamos.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/¿Qué evaluamos.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778412486252-914vo5sza","img_0":{"img":"{{context_path}}/content/resources/¿Qué evaluamos.jpg","thumbnail":"{{context_path}}/content/resources/¿Qué evaluamos.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778405757414-0k5x1867d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778405757414-0k5x1867d</odePageId>
+      <odeBlockId>block-1778413638013-67qwu32d1</odeBlockId>
+      <blockName>Lista de cotejo</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778405757414-0k5x1867d</odePageId>
+          <odeBlockId>block-1778413638013-67qwu32d1</odeBlockId>
+          <odeIdeviceId>idevice-1778413638011-c73bt411f</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778413638011-c73bt411f" title="" href="{{context_path}}/content/resources/Lista de cotejo.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Lista de cotejo.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778413638011-c73bt411f","img_0":{"img":"{{context_path}}/content/resources/Lista de cotejo.jpg","thumbnail":"{{context_path}}/content/resources/Lista de cotejo.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778405757414-0k5x1867d</odePageId>
+      <odeBlockId>block-1778414246329-zaq3adfus</odeBlockId>
+      <blockName>Rúbrica producto final</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778405757414-0k5x1867d</odePageId>
+          <odeBlockId>block-1778414246329-zaq3adfus</odeBlockId>
+          <odeIdeviceId>idevice-1778414246327-9d0stqh5f</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778414246327-9d0stqh5f" title="" href="{{context_path}}/content/resources/CRITERIOS.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/CRITERIOS.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778414246327-9d0stqh5f","img_0":{"img":"{{context_path}}/content/resources/CRITERIOS.jpg","thumbnail":"{{context_path}}/content/resources/CRITERIOS.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778415137127-2qmeby2p5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos y autoría</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y autoría</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778415137127-2qmeby2p5</odePageId>
+      <odeBlockId>block-1778415145408-0mc4kzwfy</odeBlockId>
+      <blockName>Créditos y autoría</blockName>
+      <iconName>agreement</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778415137127-2qmeby2p5</odePageId>
+          <odeBlockId>block-1778415145408-0mc4kzwfy</odeBlockId>
+          <odeIdeviceId>idevice-1778415145407-8pc9w11w7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>AUTORÍA:</strong> Marina Mostazo Aranda</p>
+<p><strong>DESCRIPCIÓN DEL RECURSO:</strong> Recurso educativo de matemáticas para 1º de Educación Primaria en el que el alumnado elabora el presupuesto de una visita a la granja escuela.</p>
+<p><strong>LICENCIA DE USO:</strong> Este recurso se comparte bajo licencia Creative Commons </p>
+<p><strong>Descarga version editable: </strong><a href="exe-package:elp" title="Descarga versión editable" download="exe-package:elp-name">https://drive.google.com/file/d/1dyc-ZKbbC4BrBrYA-CWJpi9MNFhPalv1/view?usp=sharing</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778415145407-8pc9w11w7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>AUTORÍA:</strong> Marina Mostazo Aranda</p>\n<p><strong>DESCRIPCIÓN DEL RECURSO:</strong> Recurso educativo de matemáticas para 1º de Educación Primaria en el que el alumnado elabora el presupuesto de una visita a la granja escuela.</p>\n<p><strong>LICENCIA DE USO:</strong> Este recurso se comparte bajo licencia Creative Commons </p>\n<p><strong>Descarga version editable: </strong><a href=\"exe-package:elp\" title=\"Descarga versión editable\" download=\"exe-package:elp-name\">https://drive.google.com/file/d/1dyc-ZKbbC4BrBrYA-CWJpi9MNFhPalv1/view?usp=sharing</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
